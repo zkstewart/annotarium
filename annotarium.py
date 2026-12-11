@@ -1478,8 +1478,8 @@ def main():
     qcfatabulateparser.add_argument("--suffix", dest="suffix",
                                     required=False,
                                     help="""Optionally, specify the file suffix that identifies
-                                    'fasta stats' output files; default == '.stats'""",
-                                    default=".stats")
+                                    'fasta stats' output files; default == '.stats.tsv'""",
+                                    default=".stats.tsv")
     qcfatabulateparser.add_argument("--depth", dest="maxDepth",
                                     required=False,
                                     type=int,
